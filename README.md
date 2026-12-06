@@ -36,7 +36,7 @@ You need **Python 3.9+** installed.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/Angry-Birds-Game.git
+git clone https://github.com/saiviv187/Angry-Birds-Game.git
 cd Angry-Birds-Game
 
 # 2. (Recommended) create a virtual environment
